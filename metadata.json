@@ -1,0 +1,6 @@
+{
+  "name": "Chitra Studio",
+  "description": "AI photo editor to change backgrounds, enhance and clean photos, swap outfits, and transform images into any creative style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

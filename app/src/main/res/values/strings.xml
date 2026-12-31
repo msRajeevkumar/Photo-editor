@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">Chitra Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_creations">Creations</string>
+
+    <!-- Home -->
+    <string name="brand_tagline">AI Photo Atelier</string>
+    <string name="hero_badge">MAGIC STUDIO</string>
+    <string name="hero_title">Reimagine every\nframe with AI</string>
+    <string name="hero_subtitle">Swap backgrounds, clean &amp; enhance clarity, try new outfits, or transform into any art style.</string>
+    <string name="cta_open_photo">Open Photo</string>
+    <string name="cta_try_sample">Try Sample</string>
+    <string name="section_magic_tools">Magic Tools</string>
+    <string name="section_magic_tools_sub">Tap any tool to begin editing</string>
+    <string name="section_sample_portraits">Try with Studio Portraits</string>
+    <string name="section_sample_portraits_sub">Test every AI edit instantly</string>
+    <string name="section_recent_edits">Recent Creations</string>
+    <string name="see_all">See all</string>
+
+    <!-- Tool Names & Subtitles -->
+    <string name="tool_background">Background</string>
+    <string name="tool_background_short">BG Swap</string>
+    <string name="tool_background_desc">Change scenes &amp; studio backdrops</string>
+    <string name="tool_clean">Clean</string>
+    <string name="tool_clean_short">Enhance</string>
+    <string name="tool_clean_desc">Sharpen, denoise &amp; restore clarity</string>
+    <string name="tool_outfit">Outfit</string>
+    <string name="tool_outfit_short">Clothes</string>
+    <string name="tool_outfit_desc">Switch shirts, suits &amp; ethnic wear</string>
+    <string name="tool_style">Style</string>
+    <string name="tool_style_short">Art Style</string>
+    <string name="tool_style_desc">Cinematic, anime, oil paint &amp; more</string>
+
+    <!-- Editor -->
+    <string name="editor_empty_title">Pick a photo to start</string>
+    <string name="editor_empty_sub">Select from your gallery or choose a sample portrait below</string>
+    <string name="editor_custom_hint_bg">Describe any background (English or Hinglish)…</string>
+    <string name="editor_custom_hint_clean">Describe what to clean or fix in this photo…</string>
+    <string name="editor_custom_hint_outfit">Describe any outfit, color, or traditional wear…</string>
+    <string name="editor_custom_hint_style">Describe any style, mood, or artistic look…</string>
+    <string name="editor_generate">Generate Edit</string>
+    <string name="editor_generating_title">Crafting your photo…</string>
+    <string name="editor_generating_sub">AI image synthesis typically takes 20–60 seconds</string>
+    <string name="editor_before">BEFORE</string>
+    <string name="editor_after">AFTER</string>
+    <string name="editor_save">Save</string>
+    <string name="editor_share">Share</string>
+    <string name="editor_continue">Layer Edit</string>
+    <string name="editor_saved_toast">Saved to Gallery (Pictures/ChitraStudio)</string>
+    <string name="editor_save_failed">Could not save photo to Gallery</string>
+    <string name="editor_layered_toast">Applied! Ready for your next edit</string>
+    <string name="editor_change_photo">Photo</string>
+    <string name="editor_reset">Reset</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_retry">Try Again</string>
+    <string name="editor_dismiss">Dismiss</string>
+    <string name="editor_custom_label">Custom Instruction</string>
+    <string name="editor_presets_label">Quick Presets</string>
+    <string name="editor_ratio_label">Framing</string>
+
+    <!-- Creations -->
+    <string name="creations_title">Creations</string>
+    <string name="creations_subtitle">Your saved AI photo edits</string>
+    <string name="creations_filter_all">All</string>
+    <string name="creations_empty_title">No creations yet</string>
+    <string name="creations_empty_sub">Your background swaps, cleanups, outfit changes, and styled portraits will appear here automatically.</string>
+    <string name="creations_open_studio">Start Editing</string>
+    <string name="creations_delete">Delete</string>
+    <string name="creations_delete_confirm_title">Delete this creation?</string>
+    <string name="creations_delete_confirm_body">This removes it from your Chitra Studio history. Photos already saved to your phone gallery stay safe.</string>
+    <string name="creations_cancel">Cancel</string>
+    <string name="creations_edit_again">Edit Again</string>
+    <string name="creations_compare_hint">Drag slider to compare original and edited photo</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Editorial portrait showing before and after background transformation</string>
+    <string name="cd_sample_portrait">Sample studio portrait ready to edit</string>
+    <string name="cd_empty_gallery">Floating glass photo frames illustration</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_photo_canvas">Photo editing canvas</string>
+    <string name="cd_undo">Undo last edit</string>
+    <string name="cd_reset">Reset to original photo</string>
+    <string name="cd_pick_photo">Pick another photo</string>
+    <string name="cd_compare_handle">Drag to compare before and after</string>
+    <string name="cd_clear_prompt">Clear custom instruction</string>
+    <string name="cd_app_logo">Chitra Studio logo</string>
+</resources>
